@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sessions — Wayawa Photo Studio</title>
+  <meta name="description" content="Portrait, wedding, birthday, kids and fashion photography sessions at Wayawa Photo Studio in Ibadan.">
+  <meta name="theme-color" content="#fcfaf6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23fcfaf6'/%3E%3Cpath d='M9 12l5.5 17L20 17l5.5 12L31 12' fill='none' stroke='%232d261f' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Hanken+Grotesk:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="mk" viewBox="0 0 40 40">
+        <rect x="1" y="1" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M9 14l5.5 16L20 18l5.5 12L31 14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="20" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </symbol>
+      <symbol id="wa" viewBox="0 0 24 24">
+        <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header id="hd">
+    <div class="bar">
+      <a class="logo" href="index.html" aria-label="Wayawa Photo Studio">
+        <svg><use href="#mk"/></svg>
+        <span><b>Wayawa</b><small>Photo Studio</small></span>
+      </a>
+      <nav class="nav" id="nv">
+        <a href="about.html">About</a>
+        <a href="sessions.html" class="active">Sessions</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn" href="contact.html">Book now</a>
+      </nav>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button class="mn" id="mn" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="in rv">
+      <h1>Sessions</h1>
+      <p>Choose the experience that fits the moment you want to remember.</p>
+    </div>
+  </section>
+
+  <section class="pn" style="padding-top:20px;">
+    <div class="in">
+      <div class="g4 sv">
+        <div class="gl rv">
+          <h3>Portraits</h3>
+          <p>Confident studio portraits for birthdays, profiles, LinkedIn, personal branding and just because. Clean light, natural direction, images that feel like the best version of you.</p>
+          <a href="contact.html?session=Portrait">Book this session</a>
+        </div>
+        <div class="gl rv" style="--d:.1s">
+          <h3>Weddings &amp; Couples</h3>
+          <p>Bridal, traditional, pre-wedding and couple sessions told with warmth and elegance. We focus on connection and the quiet details that make your story unique.</p>
+          <a href="contact.html?session=Wedding%20or%20couple">Book this session</a>
+        </div>
+        <div class="gl rv" style="--d:.2s">
+          <h3>Birthdays &amp; Kids</h3>
+          <p>Milestone shoots, first birthdays, cake smashes and family sets full of joy. Patient, playful direction that works with children’s natural energy.</p>
+          <a href="contact.html?session=Birthday%20or%20kids">Book this session</a>
+        </div>
+        <div class="gl rv" style="--d:.3s">
+          <h3>Fashion &amp; Brands</h3>
+          <p>Editorial looks, lookbooks and product-ready imagery for designers, stylists and small brands. Strong composition and consistent colour.</p>
+          <a href="contact.html?session=Fashion%20or%20brand">Book this session</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pn" style="background: var(--bg);">
+    <div class="in">
+      <div class="hd rv">
+        <h2>What to expect</h2>
+      </div>
+      <div class="g2">
+        <div class="gl rv">
+          <h3>Before the session</h3>
+          <p>We’ll discuss your ideas, help with outfit suggestions and confirm the set or backdrop. You’ll receive clear preparation notes so you arrive relaxed.</p>
+        </div>
+        <div class="gl rv" style="--d:.1s">
+          <h3>During the session</h3>
+          <p>Soft direction, natural pauses, and time to settle in. Most portrait sessions last 45–90 minutes depending on the package.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pn">
+    <div class="in" style="text-align:center; max-width:560px;">
+      <div class="gl rv">
+        <h2>Have a different idea?</h2>
+        <p style="margin:12px 0 28px; color:var(--tau);">We’re happy to create custom sessions. Just tell us what you have in mind.</p>
+        <a class="btn" href="contact.html">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Wayawa Photo Studio, Iwo Road, Ibadan, Oyo</span>
+    <span>&copy; 2026 Wayawa Photo Studio. All rights reserved.</span>
+  </footer>
+
+  <a class="wa" href="https://wa.me/2348000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg><use href="#wa"/></svg><span>Chat with us</span>
+  </a>
+
+  <script src="theme.js"></script>
+</body>
+</html>
